@@ -132,7 +132,9 @@ document.addEventListener('DOMContentLoaded', () => {
         renderTable();
 
         // Reset Form
+        const currentRollValue = rollValueInput.value;
         form.reset();
+        rollValueInput.value = currentRollValue;
         playerNameInput.focus();
     };
 
